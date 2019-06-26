@@ -1,0 +1,3 @@
+Welcome to the BZ2UIEdit wiki!
+
+This information will be filled out as time goes on...
